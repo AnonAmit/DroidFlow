@@ -1,0 +1,5 @@
+<resources>
+    <string name="started">Started</string>
+    <string name="closed">Dialog closed</string>
+    <string name="confirmed">Practice deletion confirmed</string>
+</resources>

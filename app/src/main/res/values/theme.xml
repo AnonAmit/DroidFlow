@@ -1,0 +1,8 @@
+<resources>
+    <string name="control_summary">Read visible controls, tap, scroll and replace text in the app you choose during a run. A floating Stop button appears while active. Remote planning requires separate approval.</string>
+    <style name="AppTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">#0B0B0B</item>
+        <item name="android:colorAccent">#FF4039</item>
+    </style>
+</resources>
