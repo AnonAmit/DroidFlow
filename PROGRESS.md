@@ -4,6 +4,8 @@
 
 Prepared the Android release variants, a separate debug emulator kit, UI mockups, setup instructions for MuMu and USB devices, signing guidance and a release checklist. Gradle built all three release variants and both debug test targets. The host checks below remain the evidence for this preview. The next acceptance step is to run the device regression with Accessibility enabled manually.
 
+The initial hosted build stopped in SDK setup because Android no longer distributes the legacy tools package. The workflows now request platform-tools and install the exact project SDK packages separately.
+
 ## 0.3.0 · One session across apps
 
 This is a developer preview. See [the emulator test](docs/emulator.md) for exact installation steps, example commands and expected results. [Research notes](docs/research.md) describe how the documented Skydive interaction and the independent Stardive example informed this Android implementation.
