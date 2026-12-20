@@ -93,4 +93,4 @@ The native script verifies the pinned llama.cpp archive and compiles both 64-bit
 | [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [Test report](PROGRESS.md) | Shipped changes, open verification work and device limitations |
 | [Contributing](CONTRIBUTING.md) · [Issues](https://github.com/AnonAmit/DroidFlow/issues) | Build instructions, test expectations and bug reports |
 
-Created and maintained by [**AnonAmit**](https://github.com/AnonAmit). Licensed under [Apache 2.0](LICENSE). [Third-party notices](NOTICE.md).
+Created and maintained by [**AnonAmit**](https://github.com/AnonAmit). Licensed under [Apache 2.0](LICENSE). [Third-party notice](NOTICE.md).
